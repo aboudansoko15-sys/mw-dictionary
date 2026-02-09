@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Merriam-Webster Dictionary Search</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Merriam-Webster Dictionary</h1>
+    <p class="sub">
+      Type a word and I'll show the first definition.
+    </p>
+
+    <div class="row">
+      <input id="wordInput" type="text" placeholder="Enter a word (ex: test)" autocomplete="off" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="status" class="status" aria-live="polite"></div>
+
+    <section id="result" class="card hidden">
+      <h2 id="resultWord"></h2>
+      <p id="resultType" class="muted"></p>
+      <ol id="defs"></ol>
+    </section>
+
+    <section id="suggestions" class="card hidden">
+      <h2>Did you mean:</h2>
+      <ul id="sugList"></ul>
+    </section>
+
+    <footer class="foot">
+      <small>Powered by Merriam-Webster Dictionary API</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
